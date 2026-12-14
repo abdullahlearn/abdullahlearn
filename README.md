@@ -1,11 +1,10 @@
-
 <div align="center">
 
 # Hey, I'm Abdullah 👋
 
-### Cybersecurity Enthusiast | Developer 
+### Aspiring Cybersecurity Professional | Python & Linux
 
-Exploring cybersecurity, building projects, and documenting my journey.
+Learning cybersecurity, building projects, and documenting the journey along the way.
 
 <br>
 
@@ -14,14 +13,11 @@ Exploring cybersecurity, building projects, and documenting my journey.
 
 </div>
 
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9A6&center=true&vCenter=true&width=650&lines=Learning+Cybersecurity;Exploring+Linux+%26+Networking;Building+with+Python;Turning+Curiosity+Into+Projects" />
+<img alt="Typing animation: Learning Cybersecurity, Exploring Linux and Networking, Building a Stealth Game in Python, Turning Curiosity Into Projects" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9A6&center=true&vCenter=true&width=700&lines=Learning+Cybersecurity;Exploring+Linux+%26+Networking;Building+a+Stealth+Game+in+Python;Turning+Curiosity+Into+Projects" />
 
 </div>
-
-
 
 <h2 align="center">⚡ About Me</h2>
 
@@ -31,14 +27,14 @@ Exploring cybersecurity, building projects, and documenting my journey.
 
 ### 👨‍💻 Who Am I?
 
-- 🔐 Exploring cybersecurity
-- 🐧 Learning Linux fundamentals
-- 💻 Developing programming skills
-- 🤖 Exploring AI-assisted development
-- 📚 Documenting my learning journey
+- 🔐 Studying cybersecurity fundamentals
+- 🐧 Learning Linux and the command line
+- 🐍 Building programming skills with Python
+- 🌐 Getting to grips with networking
+- 📚 Documenting what I learn as I go
 
 </td>
-<td align="center" width="180%">
+<td align="center" width="50%">
 
 ### 📌 Current Status
 
@@ -46,20 +42,52 @@ Exploring cybersecurity, building projects, and documenting my journey.
 name: Abdullah
 role: Student
 focus:
-   - Cybersecurity
-   - Linux
-   - Programming
-currently_learning:
+  - Cybersecurity
+  - Linux
   - Python
+currently_building: BLACKOUT
+currently_learning:
   - Networking
-  - Security
+  - Security concepts
 ```
 
 </td>
 </tr>
 </table>
 
+<h2 align="center">🚀 Featured Project</h2>
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=abdullahlearn&repo=BLACKOUT&theme=github_dark&hide_border=true">
+  <img alt="BLACKOUT repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=abdullahlearn&repo=BLACKOUT&theme=default&hide_border=true" />
+</picture>
+
+</div>
+
+### 🕶️ BLACKOUT: a 2D stealth infiltration game
+
+*In development, 9 Dec 2026 to 31 Jan 2027.*
+
+A top-down stealth game built with **Python** and **Pygame**. The goal: infiltrate a research facility, avoid guards and rotating cameras, steal a classified data drive, and reach extraction undetected.
+
+I'm building it step by step, using simple geometric shapes and placeholder graphics so the focus stays on the code and the game design. Along the way I'm learning object-oriented programming, vectors, finite state machines, and game architecture.
+
+**Done so far**
+
+- ✅ Game window, game loop, and a steady 60 FPS
+- ✅ Player movement (WASD / arrow keys) that stays inside the screen
+
+**Planned**
+
+- 🔲 Tile-based levels
+- 🔲 Guards with patrol routes and a state machine (patrolling, suspicious, chasing, searching)
+- 🔲 Cameras with a field of view and line-of-sight detection
+- 🔲 Suspicion and detection meters, alarms
+- 🔲 Multiple levels, menus, and game over / restart flow
+
+📂 **[View the repository](https://github.com/abdullahlearn/BLACKOUT)** to follow the development log.
 
 <h2 align="center">🛠️ Technologies & Tools</h2>
 
@@ -67,87 +95,38 @@ currently_learning:
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,bash" />
+<img alt="Python, C++, Bash" src="https://skillicons.dev/icons?i=python,cpp,bash" />
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+<img alt="Git, GitHub, VS Code, Linux" src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+
+### Currently Using
+
+<img alt="Pygame-ce" src="https://img.shields.io/badge/Pygame--ce-111827?style=for-the-badge&logo=python&logoColor=00D9A6" />
 
 ### Areas of Interest
 
-<img src="https://img.shields.io/badge/Cybersecurity-111827?style=for-the-badge&logo=protonvpn&logoColor=00D9A6" />
-<img src="https://img.shields.io/badge/Networking-111827?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Artificial_Intelligence-111827?style=for-the-badge&logo=openai&logoColor=white" />
+<img alt="Cybersecurity" src="https://img.shields.io/badge/Cybersecurity-111827?style=for-the-badge&logo=protonvpn&logoColor=00D9A6" />
+<img alt="Networking" src="https://img.shields.io/badge/Networking-111827?style=for-the-badge&logo=cisco&logoColor=white" />
+<img alt="Artificial Intelligence" src="https://img.shields.io/badge/Artificial_Intelligence-111827?style=for-the-badge&logo=openai&logoColor=white" />
 
 </div>
-
-
-<h2 align="center">🎯 Current Focus</h2>
-
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-🐧
-
-**Linux**
-
-System fundamentals and command-line proficiency.
-
-</td>
-<td align="center" width="50%">
-
-🔐
-
-**Cybersecurity**
-
-Studying security concepts and frameworks.
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-🐍
-
-**Python**
-
-Learning programming through practical projects.
-
-</td>
-<td align="center" width="50%">
-
-🤖
-
-**AI Development**
-
-Experimenting with AI-assisted coding.
-
-</td>
-</tr>
-</table>
-
-
 
 <!-- GITHUB STATISTICS -->
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">📊 GitHub Activity</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullahlearn&show_icons=true&theme=github_dark&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=abdullahlearn&show_icons=true&theme=github_dark&hide_border=true">
+  <img alt="GitHub stats" width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullahlearn&show_icons=true&theme=default&hide_border=true" />
+</picture>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahlearn&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
-<br>
-
-<!-- CONTRIBUTION STREAK -->
-<h2 align="center">🔥 Contribution Activity</h2>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abdullahlearn&theme=github-dark-blue&hide_border=true" width="70%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=abdullahlearn&theme=github-dark-blue&hide_border=true">
+  <img alt="GitHub contribution streak" width="49%" src="https://streak-stats.demolab.com?user=abdullahlearn&theme=default&hide_border=true" />
+</picture>
 
 </div>
 
@@ -158,6 +137,8 @@ Experimenting with AI-assisted coding.
 
 ### 💡 Learning never stops. Neither does curiosity.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=120&section=footer" width="100%" />
+Open to learning from and collaborating with others on security and Python projects. Feel free to connect on [LinkedIn](https://www.linkedin.com/in/muhammad-abdullah365/).
+
+<img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:238636&height=120&section=footer" width="100%" />
 
 </div>
